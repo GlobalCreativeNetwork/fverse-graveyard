@@ -1,0 +1,268 @@
+{
+  "dataset": "Fverse Unleashed open datasets (initial archive)",
+  "source": "https://fverseunleashed.com/",
+  "repository": "https://github.com/GlobalCreativeNetwork/fverse-graveyard",
+  "generated_at_utc": "2026-12-24T00:10:51Z",
+  "generated_at_europe_amsterdam": "2026-12-24T01:10:51+01:00",
+  "snapshot_date": "2026-12-24",
+  "timestamps": "All timestamps are UTC as stored by the game database",
+  "license": "CC0-1.0",
+  "sanitization": {
+    "private_memory_entries_removed_from_learned_public_json": 12750,
+    "excluded_columns": [
+      "user_id",
+      "learned_archive_json",
+      "email",
+      "guest_ip",
+      "password",
+      "tokens"
+    ],
+    "pattern_redactions_needed": 0
+  },
+  "files": [
+    {
+      "path": "datasets/graveyard/graveyard_ai.csv",
+      "bytes": 10079283,
+      "rows": 7037,
+      "sha256": "b267871df964b07a8308bb09294c5fae81b8fb27c4298e1c46193a94be9a7a9f",
+      "date_column": "died_at",
+      "date_min_utc": "2025-11-30 23:07:20",
+      "date_max_utc": "2026-12-23 04:05:44",
+      "human_rows": 0,
+      "ai_rows": 7037
+    },
+    {
+      "path": "datasets/graveyard/graveyard_ai.jsonl",
+      "bytes": 14620548,
+      "rows": 7037,
+      "sha256": "49161e8f842844d342843ac99aa36baa26c2534602dfc9819f9f923c52a2394d",
+      "date_column": "died_at",
+      "date_min_utc": "2025-11-30 23:07:20",
+      "date_max_utc": "2026-12-23 04:05:44",
+      "human_rows": 0,
+      "ai_rows": 7037
+    },
+    {
+      "path": "datasets/graveyard/graveyard_all.csv",
+      "bytes": 10138731,
+      "rows": 7144,
+      "sha256": "379672fce70e8e1748f3f0a74f4a121e055c1f0a29896e3cfc825b5d1d8c9fbd",
+      "date_column": "died_at",
+      "date_min_utc": "2025-11-30 23:07:20",
+      "date_max_utc": "2026-12-23 04:05:44",
+      "human_rows": 107,
+      "ai_rows": 7037
+    },
+    {
+      "path": "datasets/graveyard/graveyard_all.jsonl",
+      "bytes": 14755592,
+      "rows": 7144,
+      "sha256": "253de80b9bd45728990560217ce3b3bb946d62b171a8c54f2c463402c776e4d3",
+      "date_column": "died_at",
+      "date_min_utc": "2025-11-30 23:07:20",
+      "date_max_utc": "2026-12-23 04:05:44",
+      "human_rows": 107,
+      "ai_rows": 7037
+    },
+    {
+      "path": "datasets/graveyard/graveyard_human.csv",
+      "bytes": 60034,
+      "rows": 107,
+      "sha256": "164458c6432a36b71610b4f14e2c167a4ceae4fa38611f9eaef35eaa08ac8396",
+      "date_column": "died_at",
+      "date_min_utc": "2025-12-01 23:33:35",
+      "date_max_utc": "2026-10-11 14:43:08",
+      "human_rows": 107,
+      "ai_rows": 0
+    },
+    {
+      "path": "datasets/graveyard/graveyard_human.jsonl",
+      "bytes": 135044,
+      "rows": 107,
+      "sha256": "351ef311edba2335d6a4c99debebd3caabd3594a780156396c507c040695d11d",
+      "date_column": "died_at",
+      "date_min_utc": "2025-12-01 23:33:35",
+      "date_max_utc": "2026-10-11 14:43:08",
+      "human_rows": 107,
+      "ai_rows": 0
+    },
+    {
+      "path": "datasets/kills/battles_all.csv",
+      "bytes": 1891873,
+      "rows": 17667,
+      "sha256": "adb73f54948376a267bf6ca18c2bce0f3783beedad533fc6f34e5eba353d97ce",
+      "date_column": "battle_time",
+      "date_min_utc": "2024-09-30 05:34:40",
+      "date_max_utc": "2026-12-23 04:25:53",
+      "result_counts": {
+        "unknown": 500,
+        "kill": 15661,
+        "defend": 1506
+      }
+    },
+    {
+      "path": "datasets/kills/battles_all.jsonl",
+      "bytes": 4736131,
+      "rows": 17667,
+      "sha256": "1240f4ff15a58427b70420518ef23db5388c0826d4498af38084a1d4ac824f57",
+      "date_column": "battle_time",
+      "date_min_utc": "2024-09-30 05:34:40",
+      "date_max_utc": "2026-12-23 04:25:53",
+      "result_counts": {
+        "unknown": 500,
+        "kill": 15661,
+        "defend": 1506
+      }
+    },
+    {
+      "path": "datasets/kills/fallen_avatars_all.csv",
+      "bytes": 2559515,
+      "rows": 27510,
+      "sha256": "a2feeb27ef0085a569577953f64e2ff9356e6b856a8c1531b00a9392368c221c",
+      "date_column": "killed_at",
+      "date_min_utc": "2024-10-02 19:15:35",
+      "date_max_utc": "2026-12-23 15:00:25",
+      "breakdown": {
+        "ai": 27353,
+        "human": 157
+      },
+      "status_counts": {
+        "dead": 7,
+        "killed": 20359,
+        "truly_death": 7144
+      }
+    },
+    {
+      "path": "datasets/kills/fallen_avatars_all.jsonl",
+      "bytes": 6575883,
+      "rows": 27510,
+      "sha256": "930cbab780ec773bfae759758f383241062f9f1608f69b3073834515ae1c61b7",
+      "date_column": "killed_at",
+      "date_min_utc": "2024-10-02 19:15:35",
+      "date_max_utc": "2026-12-23 15:00:25",
+      "breakdown": {
+        "ai": 27353,
+        "human": 157
+      },
+      "status_counts": {
+        "dead": 7,
+        "killed": 20359,
+        "truly_death": 7144
+      }
+    },
+    {
+      "path": "datasets/kills/mech_wars_matches_all.csv",
+      "bytes": 7417060,
+      "rows": 39269,
+      "sha256": "d8aa1096f409e0ccf633f31a2ce34f9b1f224a4e3f502633e47d1e934624c747",
+      "date_column": "created_at",
+      "date_min_utc": "2026-10-07 08:46:12",
+      "date_max_utc": "2026-12-24 00:04:55",
+      "result_counts": {
+        "kill": 1,
+        "loss": 12335,
+        "wound": 12283,
+        "win_shielded": 12107,
+        "erase": 1776,
+        "no_effect": 765,
+        "last_avatar_blocked": 2
+      }
+    },
+    {
+      "path": "datasets/kills/mech_wars_matches_all.jsonl",
+      "bytes": 18333652,
+      "rows": 39269,
+      "sha256": "f4ccad8399a35771ae8199d49979dda931d803953f058a47a8c074f9f38b20b9",
+      "date_column": "created_at",
+      "date_min_utc": "2026-10-07 08:46:12",
+      "date_max_utc": "2026-12-24 00:04:55",
+      "result_counts": {
+        "kill": 1,
+        "loss": 12335,
+        "wound": 12283,
+        "win_shielded": 12107,
+        "erase": 1776,
+        "no_effect": 765,
+        "last_avatar_blocked": 2
+      }
+    },
+    {
+      "path": "datasets/rankings/2026-12-24_snapshot_characters.csv",
+      "bytes": 153923,
+      "rows": 1430,
+      "sha256": "558a5a5c4837c09d818963b537ce7a4af30b95789306d47f7a5c85756c764a90",
+      "breakdown": {
+        "ai": 192,
+        "human": 1237,
+        "human/guest": 1
+      }
+    },
+    {
+      "path": "datasets/rankings/2026-12-24_snapshot_characters.jsonl",
+      "bytes": 517560,
+      "rows": 1430,
+      "sha256": "c773a8698c08ebef74e33818405bbabb658c21c7f73ab4ea4056675332132832",
+      "breakdown": {
+        "ai": 192,
+        "human": 1237,
+        "human/guest": 1
+      }
+    },
+    {
+      "path": "datasets/rankings/2026-12-24_snapshot_clans.csv",
+      "bytes": 10261,
+      "rows": 105,
+      "sha256": "146405551e4e161b6ac7a744f0fa652599c7f6927191d27731d7ec7f9d46c461"
+    },
+    {
+      "path": "datasets/rankings/2026-12-24_snapshot_clans.jsonl",
+      "bytes": 21101,
+      "rows": 105,
+      "sha256": "6003c79730b2df274804bc9746e6565119cac281b06508f8a67fc65ef9424b65"
+    },
+    {
+      "path": "datasets/rankings/2026-12-24_snapshot_orb_peaks.csv",
+      "bytes": 7926,
+      "rows": 91,
+      "sha256": "0cb2b6fc164a095a885a5bc36ae5288ace8f5c99a6bc1bfa72dbc929301aa19b",
+      "breakdown": {
+        "ai": 81,
+        "human": 9,
+        "human/guest": 1
+      }
+    },
+    {
+      "path": "datasets/rankings/2026-12-24_snapshot_orb_peaks.jsonl",
+      "bytes": 22086,
+      "rows": 91,
+      "sha256": "05b81d548982b9ec8c6bbdf2176ec002c8f06bd7bfadb16e727ee4db99e82448",
+      "breakdown": {
+        "ai": 81,
+        "human": 9,
+        "human/guest": 1
+      }
+    },
+    {
+      "path": "datasets/rankings/2026-12-24_snapshot_players_powerscore.csv",
+      "bytes": 4016,
+      "rows": 91,
+      "sha256": "493c2527150a47b55e898934d3984360ee7240391f64e33afb4382de3ea62f65",
+      "breakdown": {
+        "ai": 81,
+        "human": 9,
+        "human/guest": 1
+      }
+    },
+    {
+      "path": "datasets/rankings/2026-12-24_snapshot_players_powerscore.jsonl",
+      "bytes": 14388,
+      "rows": 91,
+      "sha256": "6a14547bc99ee606d64975597493c5835f9225a7bad3b87f1b1faa6040c08576",
+      "breakdown": {
+        "ai": 81,
+        "human": 9,
+        "human/guest": 1
+      }
+    }
+  ]
+}
