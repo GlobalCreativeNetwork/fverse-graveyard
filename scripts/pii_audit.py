@@ -39,6 +39,7 @@ for dp, dn, fn in os.walk(ROOT):
         except (UnicodeDecodeError, IsADirectoryError):
             continue
         files += 1
+        text = text.replace("GlobalCreativeNetwork@users.noreply.github.com", "")  # git commit identity, not personal data
         for label, rx in (("email", EMAIL), ("ipv4", IPV4), ("secret_assignment", SECRET),
                           ("bearer_credential", BEARER), ("private_marker", PRIV), ("private_memory", PRIV_MEM)):
             for m in rx.finditer(text):
