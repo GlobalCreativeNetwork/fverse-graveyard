@@ -1,0 +1,13 @@
+{
+    "kind": "clan_activity",
+    "period": "2026-12",
+    "record_count": 6442,
+    "bytes": 57050,
+    "sha256": "1e5923436cbfd04039688a4275690a78b22297c349847503ac919c515af814fe",
+    "min_id": 13606,
+    "max_id": 20047,
+    "min_date": "2026-12-01 00:01:17",
+    "max_date": "2026-12-16 21:25:13",
+    "public": true,
+    "schema_version": 1
+}

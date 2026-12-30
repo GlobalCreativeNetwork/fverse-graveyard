@@ -1,0 +1,13 @@
+{
+    "kind": "bulletin",
+    "period": "2026-12",
+    "record_count": 219402,
+    "bytes": 3909413,
+    "sha256": "f90a3b8d358a2d012631f8e632050cb57d160c777aed97bd637c072235906c12",
+    "min_id": 3961004,
+    "max_id": 4228502,
+    "min_date": "2026-12-01 00:00:40",
+    "max_date": "2026-12-16 21:29:06",
+    "public": true,
+    "schema_version": 1
+}

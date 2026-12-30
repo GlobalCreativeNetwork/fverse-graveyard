@@ -1,0 +1,13 @@
+{
+    "kind": "chronosia_events",
+    "period": "2026-08",
+    "record_count": 24312,
+    "bytes": 184960,
+    "sha256": "3c12d54d34291fe33c908e7d93605123a93c789d85fb519f4417f1596c11f977",
+    "min_id": 67330,
+    "max_id": 91641,
+    "min_date": "2026-08-01 00:00:34",
+    "max_date": "2026-08-31 23:50:18",
+    "public": true,
+    "schema_version": 1
+}

@@ -1,268 +1,441 @@
 {
-  "dataset": "Fverse Unleashed open datasets (initial archive)",
-  "source": "https://fverseunleashed.com/",
+  "generated_at": "2026-12-30T22:39:55+01:00",
   "repository": "https://github.com/GlobalCreativeNetwork/fverse-graveyard",
-  "generated_at_utc": "2026-12-24T00:10:51Z",
-  "generated_at_europe_amsterdam": "2026-12-24T01:10:51+01:00",
-  "snapshot_date": "2026-12-24",
-  "timestamps": "All timestamps are UTC as stored by the game database",
   "license": "CC0-1.0",
-  "sanitization": {
-    "private_memory_entries_removed_from_learned_public_json": 12750,
-    "excluded_columns": [
-      "user_id",
-      "learned_archive_json",
-      "email",
-      "guest_ip",
-      "password",
-      "tokens"
-    ],
-    "pattern_redactions_needed": 0
-  },
+  "file_count": 72,
+  "total_bytes": 122448223,
   "files": [
     {
+      "path": "datasets/archive/agent_actions/2026-02/agent_actions_2026-02.jsonl.gz",
+      "rows": 20821,
+      "bytes": 138467,
+      "sha256": "e77045c660067127a7fb967b2587da9ae4411c26dd3ec3523e28693131ed3eed"
+    },
+    {
+      "path": "datasets/archive/agent_actions/2026-03/agent_actions_2026-03.jsonl.gz",
+      "rows": 20914,
+      "bytes": 189848,
+      "sha256": "7c4e30c4b07865c29d074e9474dc191837ba66f7695835d2ff9f6f9a33a2862b"
+    },
+    {
+      "path": "datasets/archive/agent_actions/2026-04/agent_actions_2026-04.jsonl.gz",
+      "rows": 36958,
+      "bytes": 289091,
+      "sha256": "80b6b323406d3fa6e76c4dff8af7a5ba7580608ae19ca117ffde03608b84978d"
+    },
+    {
+      "path": "datasets/archive/agent_actions/2026-05/agent_actions_2026-05.jsonl.gz",
+      "rows": 51812,
+      "bytes": 413375,
+      "sha256": "4427c309ccd1f574be2d45ff5c26be577ff985fca2d45774a250ca1078d4ab5f"
+    },
+    {
+      "path": "datasets/archive/agent_actions/2026-06/agent_actions_2026-06.jsonl.gz",
+      "rows": 53083,
+      "bytes": 413307,
+      "sha256": "00272cef6182a659b3e88e9ba6cc82537578fbf57f76afb59120f2a1941c2033"
+    },
+    {
+      "path": "datasets/archive/agent_actions/2026-07/agent_actions_2026-07.jsonl.gz",
+      "rows": 55131,
+      "bytes": 429207,
+      "sha256": "1b79ec72c9c1dff6780e9910b977482782f712e130ab5fa26d56a70d1996754e"
+    },
+    {
+      "path": "datasets/archive/agent_actions/2026-08/agent_actions_2026-08.jsonl.gz",
+      "rows": 56668,
+      "bytes": 441729,
+      "sha256": "3c18c70ad8e5dc20a0d8148e3606928d750a636a59f7536e3283ac049c4a540a"
+    },
+    {
+      "path": "datasets/archive/agent_actions/2026-09/agent_actions_2026-09.jsonl.gz",
+      "rows": 100613,
+      "bytes": 879212,
+      "sha256": "48666c27456f121c994c8498bbba4681938faeed0649960ab0f2f6f28cd5754f"
+    },
+    {
+      "path": "datasets/archive/agent_actions/2026-10/agent_actions_2026-10.jsonl.gz",
+      "rows": 130817,
+      "bytes": 2278893,
+      "sha256": "60210eea091f6afd364574a89f83b690b395be5c64ca6222b428155a18f9dbda"
+    },
+    {
+      "path": "datasets/archive/agent_actions/2026-11/agent_actions_2026-11.jsonl.gz",
+      "rows": 238081,
+      "bytes": 5858907,
+      "sha256": "933b81027af7b0c5c22952666d9c685337d7572f9c56dcd0c532e170e10d6fbc"
+    },
+    {
+      "path": "datasets/archive/agent_actions/2026-12/agent_actions_2026-12.jsonl.gz",
+      "rows": 125639,
+      "bytes": 3063354,
+      "sha256": "8f59ded3e2db116601552914eea10c0199c7935826183d23adb9cb1333fef923"
+    },
+    {
+      "path": "datasets/archive/bulletin/2026-10/bulletin_2026-10.jsonl.gz",
+      "rows": 58904,
+      "bytes": 1143489,
+      "sha256": "99c7f5953ec7a71a15aadaba528c1fef49c1e0acce3eb9acde8fb539813049aa"
+    },
+    {
+      "path": "datasets/archive/bulletin/2026-11/bulletin_2026-11.jsonl.gz",
+      "rows": 442657,
+      "bytes": 8723600,
+      "sha256": "b8be01ee4e01d481cc968fe818bcc9bedae6813414930344d25fb5a363adf175"
+    },
+    {
+      "path": "datasets/archive/bulletin/2026-12/bulletin_2026-12.jsonl.gz",
+      "rows": 219402,
+      "bytes": 3909413,
+      "sha256": "f90a3b8d358a2d012631f8e632050cb57d160c777aed97bd637c072235906c12"
+    },
+    {
+      "path": "datasets/archive/chronosia_events/2026-05/chronosia_events_2026-05.jsonl.gz",
+      "rows": 19589,
+      "bytes": 149150,
+      "sha256": "b1b897728a0510e78e6b53dd4e1f7a2c794785805387d71044d346440e065ba8"
+    },
+    {
+      "path": "datasets/archive/chronosia_events/2026-06/chronosia_events_2026-06.jsonl.gz",
+      "rows": 23523,
+      "bytes": 179827,
+      "sha256": "eaa4c292d9fc21353feab5cdbefd5a0aa8016914e4f500b880afa1417396464b"
+    },
+    {
+      "path": "datasets/archive/chronosia_events/2026-07/chronosia_events_2026-07.jsonl.gz",
+      "rows": 24217,
+      "bytes": 184457,
+      "sha256": "34e0caac01c880969344e845978123aa7fbca3fc23444484b7fbe9898707b0fa"
+    },
+    {
+      "path": "datasets/archive/chronosia_events/2026-08/chronosia_events_2026-08.jsonl.gz",
+      "rows": 24312,
+      "bytes": 184960,
+      "sha256": "3c12d54d34291fe33c908e7d93605123a93c789d85fb519f4417f1596c11f977"
+    },
+    {
+      "path": "datasets/archive/chronosia_events/2026-09/chronosia_events_2026-09.jsonl.gz",
+      "rows": 23892,
+      "bytes": 192286,
+      "sha256": "32cfa6d39d3bbcbabc3948c36bf4adbb9be821ef26b8a3d8b49f5fcca63916e3"
+    },
+    {
+      "path": "datasets/archive/chronosia_events/2026-10/chronosia_events_2026-10.jsonl.gz",
+      "rows": 24700,
+      "bytes": 201133,
+      "sha256": "d79a0ea0113f39e4c5b60409c614849f18489e97c66c78009f77e752f93bfa51"
+    },
+    {
+      "path": "datasets/archive/chronosia_events/2026-11/chronosia_events_2026-11.jsonl.gz",
+      "rows": 23424,
+      "bytes": 189888,
+      "sha256": "98fa565e2b317390f9c73aae4a87e90474aa1c20779582add5ac4b278bbc1e0b"
+    },
+    {
+      "path": "datasets/archive/chronosia_events/2026-12/chronosia_events_2026-12.jsonl.gz",
+      "rows": 12544,
+      "bytes": 102467,
+      "sha256": "1b976fb77b52231dc1430d9c88335b29a0fb79843113af827c95f7bdffec3269"
+    },
+    {
+      "path": "datasets/archive/clan_activity/2026-10/clan_activity_2026-10.jsonl.gz",
+      "rows": 945,
+      "bytes": 8278,
+      "sha256": "8baa8989823d9d8ff1c4fbc52e6aa4df311f9eee15cfebcaf2e800656120dfc9"
+    },
+    {
+      "path": "datasets/archive/clan_activity/2026-11/clan_activity_2026-11.jsonl.gz",
+      "rows": 12660,
+      "bytes": 112192,
+      "sha256": "038faee8fa430d8296e9df9b6b6ac1861d746f0f230cf3bdb17afd4fa39b6383"
+    },
+    {
+      "path": "datasets/archive/clan_activity/2026-12/clan_activity_2026-12.jsonl.gz",
+      "rows": 6442,
+      "bytes": 57050,
+      "sha256": "1e5923436cbfd04039688a4275690a78b22297c349847503ac919c515af814fe"
+    },
+    {
+      "path": "datasets/archive/digests/2026-02/daily_digest_2026-02.jsonl.gz",
+      "rows": 8,
+      "bytes": 297,
+      "sha256": "38b0d40b9a2ab02877df8ff56397276ca41217e534ad2756038aa9f6a7fef08a"
+    },
+    {
+      "path": "datasets/archive/digests/2026-03/daily_digest_2026-03.jsonl.gz",
+      "rows": 188,
+      "bytes": 1889,
+      "sha256": "3fa0ec70e963c59a8c3cad36d6d8ba1e714059bef14f221711e0c8a7d9d4e3a2"
+    },
+    {
+      "path": "datasets/archive/digests/2026-04/daily_digest_2026-04.jsonl.gz",
+      "rows": 188,
+      "bytes": 2037,
+      "sha256": "347a6b59ace0911c1b9e559def84ead79010df2c8ce1aa3e59c9b76cdd58232b"
+    },
+    {
+      "path": "datasets/archive/digests/2026-05/daily_digest_2026-05.jsonl.gz",
+      "rows": 161,
+      "bytes": 1848,
+      "sha256": "d98bf7115e148bb48ad4c9a24b9b75e87c99200a8548294d29d6795ce1990eb4"
+    },
+    {
+      "path": "datasets/archive/digests/2026-06/daily_digest_2026-06.jsonl.gz",
+      "rows": 150,
+      "bytes": 1735,
+      "sha256": "ed10e9ddc082810fcccadc83b35101cf3bb32a80bf03063fdc2569b34872b3fe"
+    },
+    {
+      "path": "datasets/archive/digests/2026-07/daily_digest_2026-07.jsonl.gz",
+      "rows": 155,
+      "bytes": 1807,
+      "sha256": "0b2c6ecd9ebebd3f631adddd70076e127ae41040d2acacd600e7baaaad2f130a"
+    },
+    {
+      "path": "datasets/archive/digests/2026-08/daily_digest_2026-08.jsonl.gz",
+      "rows": 155,
+      "bytes": 1807,
+      "sha256": "ac34d01372c29168ccab86d693f11f320c167b299f9659e5d9e37806200043cb"
+    },
+    {
+      "path": "datasets/archive/digests/2026-09/daily_digest_2026-09.jsonl.gz",
+      "rows": 150,
+      "bytes": 2113,
+      "sha256": "2b6cdb97d78d4e554d6bd213d11ac68a3a09e3ced43622c8ef9627f8b40ed795"
+    },
+    {
+      "path": "datasets/archive/digests/2026-10/daily_digest_2026-10.jsonl.gz",
+      "rows": 211,
+      "bytes": 3969,
+      "sha256": "d0465d4d672dc6640b709dd49db6d8c2d7a7de0e5fcd7e14857a809d41737ba7"
+    },
+    {
+      "path": "datasets/archive/digests/2026-11/daily_digest_2026-11.jsonl.gz",
+      "rows": 270,
+      "bytes": 6121,
+      "sha256": "eb9922bec2cd4143c8c478d255f68b042111d210f8004a17aea47ef23722888c"
+    },
+    {
+      "path": "datasets/archive/digests/2026-12/daily_digest_2026-12.jsonl.gz",
+      "rows": 270,
+      "bytes": 6178,
+      "sha256": "aa3656e4768a5b41c1dc4132db6cc87ce2896eb8fad0992a2cdc9c302016d030"
+    },
+    {
+      "path": "datasets/archive/orphaned_avatars/2026-12-30/orphaned_avatars_2026-12-30.csv.gz",
+      "rows": 1230,
+      "bytes": 27713,
+      "sha256": "43f7a893240662a9eccbd574784178d46e302c4893ec9ee345435432ec754da8"
+    },
+    {
+      "path": "datasets/archive/orphaned_avatars/2026-12-30/orphaned_avatars_2026-12-30.jsonl.gz",
+      "rows": 1230,
+      "bytes": 35441,
+      "sha256": "be649dd9c65a7c2fd32738e5f882f02b75131feaa893228bbc2bd7b2facfd0ef"
+    },
+    {
+      "path": "datasets/archive/station_events/2026-10/station_events_2026-10.jsonl.gz",
+      "rows": 5548,
+      "bytes": 57688,
+      "sha256": "b4a4b9a5b331a69098bf6ee189b29da31d94a4736ce0e81ebbce4b7b366eeee5"
+    },
+    {
+      "path": "datasets/archive/station_events/2026-11/station_events_2026-11.jsonl.gz",
+      "rows": 11142,
+      "bytes": 118833,
+      "sha256": "431d81455d861a47ac9617d6d5bc78c67cb229f4597b295037d8a6bd417f5807"
+    },
+    {
+      "path": "datasets/archive/station_events/2026-12/station_events_2026-12.jsonl.gz",
+      "rows": 5978,
+      "bytes": 63802,
+      "sha256": "0d69fbb0f06660e9cead78a8ae1d8492441136627ce53f8c4ffd90ed6df34fee"
+    },
+    {
+      "path": "datasets/archive/technora_events/2026-04/technora_events_2026-04.jsonl.gz",
+      "rows": 108,
+      "bytes": 866,
+      "sha256": "250dae5bff8d3a6e49c79eaf9162b6bb0efe80dabe80976cc01f45d0dcf0e293"
+    },
+    {
+      "path": "datasets/archive/technora_events/2026-05/technora_events_2026-05.jsonl.gz",
+      "rows": 1192,
+      "bytes": 7224,
+      "sha256": "ca4e287ad98387a2d1c888a5dd7d4035913e56157963737641b7c4a4b811e319"
+    },
+    {
+      "path": "datasets/archive/technora_events/2026-06/technora_events_2026-06.jsonl.gz",
+      "rows": 6,
+      "bytes": 152,
+      "sha256": "7a6a6c81d39f6c83d16c2eec346ad1cbc3f44898a73b79ad5cf8f7cf91df46ed"
+    },
+    {
+      "path": "datasets/archive/technora_events/2026-08/technora_events_2026-08.jsonl.gz",
+      "rows": 5,
+      "bytes": 142,
+      "sha256": "a73573f8d073b0f78ced3394b59ce13519f184c5eff60f282e1e954ffbb2c926"
+    },
+    {
+      "path": "datasets/archive/technora_events/2026-09/technora_events_2026-09.jsonl.gz",
+      "rows": 3437,
+      "bytes": 19289,
+      "sha256": "77fa1c87a7ea3075f260b282666f0525c779879b88f8c2b82a039ca8bbf3dcda"
+    },
+    {
+      "path": "datasets/archive/technora_events/2026-10/technora_events_2026-10.jsonl.gz",
+      "rows": 12565,
+      "bytes": 73507,
+      "sha256": "63e9b058185b7ef54d42fbbafbe0ddfbae282a179552badac1ba0bf4c5cb921c"
+    },
+    {
+      "path": "datasets/archive/technora_events/2026-11/technora_events_2026-11.jsonl.gz",
+      "rows": 25083,
+      "bytes": 145030,
+      "sha256": "85c23f98b80eaef6b0bab07176005151cc06475a62425bd43dab638a2018bea8"
+    },
+    {
+      "path": "datasets/archive/technora_events/2026-12/technora_events_2026-12.jsonl.gz",
+      "rows": 8692,
+      "bytes": 50465,
+      "sha256": "e5427a368ac17ed8e8f604f5086f2618bc4fd79e3d5f9061469f4932bcbf70a2"
+    },
+    {
       "path": "datasets/graveyard/graveyard_ai.csv",
-      "bytes": 10079283,
       "rows": 7037,
-      "sha256": "b267871df964b07a8308bb09294c5fae81b8fb27c4298e1c46193a94be9a7a9f",
-      "date_column": "died_at",
-      "date_min_utc": "2025-11-30 23:07:20",
-      "date_max_utc": "2026-12-23 04:05:44",
-      "human_rows": 0,
-      "ai_rows": 7037
+      "bytes": 10079283,
+      "sha256": "b267871df964b07a8308bb09294c5fae81b8fb27c4298e1c46193a94be9a7a9f"
     },
     {
       "path": "datasets/graveyard/graveyard_ai.jsonl",
-      "bytes": 14620548,
       "rows": 7037,
-      "sha256": "49161e8f842844d342843ac99aa36baa26c2534602dfc9819f9f923c52a2394d",
-      "date_column": "died_at",
-      "date_min_utc": "2025-11-30 23:07:20",
-      "date_max_utc": "2026-12-23 04:05:44",
-      "human_rows": 0,
-      "ai_rows": 7037
+      "bytes": 14620548,
+      "sha256": "49161e8f842844d342843ac99aa36baa26c2534602dfc9819f9f923c52a2394d"
     },
     {
       "path": "datasets/graveyard/graveyard_all.csv",
-      "bytes": 10138731,
       "rows": 7144,
-      "sha256": "379672fce70e8e1748f3f0a74f4a121e055c1f0a29896e3cfc825b5d1d8c9fbd",
-      "date_column": "died_at",
-      "date_min_utc": "2025-11-30 23:07:20",
-      "date_max_utc": "2026-12-23 04:05:44",
-      "human_rows": 107,
-      "ai_rows": 7037
+      "bytes": 10138731,
+      "sha256": "379672fce70e8e1748f3f0a74f4a121e055c1f0a29896e3cfc825b5d1d8c9fbd"
     },
     {
       "path": "datasets/graveyard/graveyard_all.jsonl",
-      "bytes": 14755592,
       "rows": 7144,
-      "sha256": "253de80b9bd45728990560217ce3b3bb946d62b171a8c54f2c463402c776e4d3",
-      "date_column": "died_at",
-      "date_min_utc": "2025-11-30 23:07:20",
-      "date_max_utc": "2026-12-23 04:05:44",
-      "human_rows": 107,
-      "ai_rows": 7037
+      "bytes": 14755592,
+      "sha256": "253de80b9bd45728990560217ce3b3bb946d62b171a8c54f2c463402c776e4d3"
     },
     {
       "path": "datasets/graveyard/graveyard_human.csv",
-      "bytes": 60034,
       "rows": 107,
-      "sha256": "164458c6432a36b71610b4f14e2c167a4ceae4fa38611f9eaef35eaa08ac8396",
-      "date_column": "died_at",
-      "date_min_utc": "2025-12-01 23:33:35",
-      "date_max_utc": "2026-10-11 14:43:08",
-      "human_rows": 107,
-      "ai_rows": 0
+      "bytes": 60034,
+      "sha256": "164458c6432a36b71610b4f14e2c167a4ceae4fa38611f9eaef35eaa08ac8396"
     },
     {
       "path": "datasets/graveyard/graveyard_human.jsonl",
-      "bytes": 135044,
       "rows": 107,
-      "sha256": "351ef311edba2335d6a4c99debebd3caabd3594a780156396c507c040695d11d",
-      "date_column": "died_at",
-      "date_min_utc": "2025-12-01 23:33:35",
-      "date_max_utc": "2026-10-11 14:43:08",
-      "human_rows": 107,
-      "ai_rows": 0
+      "bytes": 135044,
+      "sha256": "351ef311edba2335d6a4c99debebd3caabd3594a780156396c507c040695d11d"
     },
     {
       "path": "datasets/kills/battles_all.csv",
-      "bytes": 1891873,
       "rows": 17667,
-      "sha256": "adb73f54948376a267bf6ca18c2bce0f3783beedad533fc6f34e5eba353d97ce",
-      "date_column": "battle_time",
-      "date_min_utc": "2024-09-30 05:34:40",
-      "date_max_utc": "2026-12-23 04:25:53",
-      "result_counts": {
-        "unknown": 500,
-        "kill": 15661,
-        "defend": 1506
-      }
+      "bytes": 1891873,
+      "sha256": "adb73f54948376a267bf6ca18c2bce0f3783beedad533fc6f34e5eba353d97ce"
     },
     {
       "path": "datasets/kills/battles_all.jsonl",
-      "bytes": 4736131,
       "rows": 17667,
-      "sha256": "1240f4ff15a58427b70420518ef23db5388c0826d4498af38084a1d4ac824f57",
-      "date_column": "battle_time",
-      "date_min_utc": "2024-09-30 05:34:40",
-      "date_max_utc": "2026-12-23 04:25:53",
-      "result_counts": {
-        "unknown": 500,
-        "kill": 15661,
-        "defend": 1506
-      }
+      "bytes": 4736131,
+      "sha256": "1240f4ff15a58427b70420518ef23db5388c0826d4498af38084a1d4ac824f57"
     },
     {
       "path": "datasets/kills/fallen_avatars_all.csv",
-      "bytes": 2559515,
       "rows": 27510,
-      "sha256": "a2feeb27ef0085a569577953f64e2ff9356e6b856a8c1531b00a9392368c221c",
-      "date_column": "killed_at",
-      "date_min_utc": "2024-10-02 19:15:35",
-      "date_max_utc": "2026-12-23 15:00:25",
-      "breakdown": {
-        "ai": 27353,
-        "human": 157
-      },
-      "status_counts": {
-        "dead": 7,
-        "killed": 20359,
-        "truly_death": 7144
-      }
+      "bytes": 2559515,
+      "sha256": "a2feeb27ef0085a569577953f64e2ff9356e6b856a8c1531b00a9392368c221c"
     },
     {
       "path": "datasets/kills/fallen_avatars_all.jsonl",
-      "bytes": 6575883,
       "rows": 27510,
-      "sha256": "930cbab780ec773bfae759758f383241062f9f1608f69b3073834515ae1c61b7",
-      "date_column": "killed_at",
-      "date_min_utc": "2024-10-02 19:15:35",
-      "date_max_utc": "2026-12-23 15:00:25",
-      "breakdown": {
-        "ai": 27353,
-        "human": 157
-      },
-      "status_counts": {
-        "dead": 7,
-        "killed": 20359,
-        "truly_death": 7144
-      }
+      "bytes": 6575883,
+      "sha256": "930cbab780ec773bfae759758f383241062f9f1608f69b3073834515ae1c61b7"
     },
     {
       "path": "datasets/kills/mech_wars_matches_all.csv",
-      "bytes": 7417060,
       "rows": 39269,
-      "sha256": "d8aa1096f409e0ccf633f31a2ce34f9b1f224a4e3f502633e47d1e934624c747",
-      "date_column": "created_at",
-      "date_min_utc": "2026-10-07 08:46:12",
-      "date_max_utc": "2026-12-24 00:04:55",
-      "result_counts": {
-        "kill": 1,
-        "loss": 12335,
-        "wound": 12283,
-        "win_shielded": 12107,
-        "erase": 1776,
-        "no_effect": 765,
-        "last_avatar_blocked": 2
-      }
+      "bytes": 7417060,
+      "sha256": "d8aa1096f409e0ccf633f31a2ce34f9b1f224a4e3f502633e47d1e934624c747"
     },
     {
       "path": "datasets/kills/mech_wars_matches_all.jsonl",
-      "bytes": 18333652,
       "rows": 39269,
-      "sha256": "f4ccad8399a35771ae8199d49979dda931d803953f058a47a8c074f9f38b20b9",
-      "date_column": "created_at",
-      "date_min_utc": "2026-10-07 08:46:12",
-      "date_max_utc": "2026-12-24 00:04:55",
-      "result_counts": {
-        "kill": 1,
-        "loss": 12335,
-        "wound": 12283,
-        "win_shielded": 12107,
-        "erase": 1776,
-        "no_effect": 765,
-        "last_avatar_blocked": 2
-      }
+      "bytes": 18333652,
+      "sha256": "f4ccad8399a35771ae8199d49979dda931d803953f058a47a8c074f9f38b20b9"
     },
     {
       "path": "datasets/rankings/2026-12-24_snapshot_characters.csv",
-      "bytes": 153923,
       "rows": 1430,
-      "sha256": "558a5a5c4837c09d818963b537ce7a4af30b95789306d47f7a5c85756c764a90",
-      "breakdown": {
-        "ai": 192,
-        "human": 1237,
-        "human/guest": 1
-      }
+      "bytes": 153923,
+      "sha256": "558a5a5c4837c09d818963b537ce7a4af30b95789306d47f7a5c85756c764a90"
     },
     {
       "path": "datasets/rankings/2026-12-24_snapshot_characters.jsonl",
-      "bytes": 517560,
       "rows": 1430,
-      "sha256": "c773a8698c08ebef74e33818405bbabb658c21c7f73ab4ea4056675332132832",
-      "breakdown": {
-        "ai": 192,
-        "human": 1237,
-        "human/guest": 1
-      }
+      "bytes": 517560,
+      "sha256": "c773a8698c08ebef74e33818405bbabb658c21c7f73ab4ea4056675332132832"
     },
     {
       "path": "datasets/rankings/2026-12-24_snapshot_clans.csv",
-      "bytes": 10261,
       "rows": 105,
+      "bytes": 10261,
       "sha256": "146405551e4e161b6ac7a744f0fa652599c7f6927191d27731d7ec7f9d46c461"
     },
     {
       "path": "datasets/rankings/2026-12-24_snapshot_clans.jsonl",
-      "bytes": 21101,
       "rows": 105,
+      "bytes": 21101,
       "sha256": "6003c79730b2df274804bc9746e6565119cac281b06508f8a67fc65ef9424b65"
     },
     {
       "path": "datasets/rankings/2026-12-24_snapshot_orb_peaks.csv",
-      "bytes": 7926,
       "rows": 91,
-      "sha256": "0cb2b6fc164a095a885a5bc36ae5288ace8f5c99a6bc1bfa72dbc929301aa19b",
-      "breakdown": {
-        "ai": 81,
-        "human": 9,
-        "human/guest": 1
-      }
+      "bytes": 7926,
+      "sha256": "0cb2b6fc164a095a885a5bc36ae5288ace8f5c99a6bc1bfa72dbc929301aa19b"
     },
     {
       "path": "datasets/rankings/2026-12-24_snapshot_orb_peaks.jsonl",
-      "bytes": 22086,
       "rows": 91,
-      "sha256": "05b81d548982b9ec8c6bbdf2176ec002c8f06bd7bfadb16e727ee4db99e82448",
-      "breakdown": {
-        "ai": 81,
-        "human": 9,
-        "human/guest": 1
-      }
+      "bytes": 22086,
+      "sha256": "05b81d548982b9ec8c6bbdf2176ec002c8f06bd7bfadb16e727ee4db99e82448"
     },
     {
       "path": "datasets/rankings/2026-12-24_snapshot_players_powerscore.csv",
-      "bytes": 4016,
       "rows": 91,
-      "sha256": "493c2527150a47b55e898934d3984360ee7240391f64e33afb4382de3ea62f65",
-      "breakdown": {
-        "ai": 81,
-        "human": 9,
-        "human/guest": 1
-      }
+      "bytes": 4016,
+      "sha256": "493c2527150a47b55e898934d3984360ee7240391f64e33afb4382de3ea62f65"
     },
     {
       "path": "datasets/rankings/2026-12-24_snapshot_players_powerscore.jsonl",
-      "bytes": 14388,
       "rows": 91,
-      "sha256": "6a14547bc99ee606d64975597493c5835f9225a7bad3b87f1b1faa6040c08576",
-      "breakdown": {
-        "ai": 81,
-        "human": 9,
-        "human/guest": 1
-      }
+      "bytes": 14388,
+      "sha256": "6a14547bc99ee606d64975597493c5835f9225a7bad3b87f1b1faa6040c08576"
+    },
+    {
+      "path": "datasets/sector-releases/2026-12-30/orphaned-settlements-2026-12-30.csv.gz",
+      "rows": 247,
+      "bytes": 5512,
+      "sha256": "9235ef87aedce05f3e84b9242f4a786a5b6f7223e378c78cc46ea15485a516dd"
+    },
+    {
+      "path": "datasets/sector-releases/2026-12-30/orphaned-settlements-2026-12-30.jsonl.gz",
+      "rows": 247,
+      "bytes": 6023,
+      "sha256": "71649b6f6bfefc2882e092504e1c4fdf3585307fd9ddedef79a53ff6ef7c658a"
+    },
+    {
+      "path": "datasets/sector-releases/2026-12-30/sector-releases-2026-12-30.csv.gz",
+      "rows": 927,
+      "bytes": 18548,
+      "sha256": "d69213fb16a969573bf4ba1b0020649eab8a7edbad4f99a23e7ab63dca090e06"
     }
   ]
 }

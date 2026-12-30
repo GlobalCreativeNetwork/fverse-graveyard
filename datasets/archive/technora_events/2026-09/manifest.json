@@ -1,0 +1,13 @@
+{
+    "kind": "technora_events",
+    "period": "2026-09",
+    "record_count": 3437,
+    "bytes": 19289,
+    "sha256": "77fa1c87a7ea3075f260b282666f0525c779879b88f8c2b82a039ca8bbf3dcda",
+    "min_id": 1312,
+    "max_id": 4748,
+    "min_date": "2026-09-03 21:53:07",
+    "max_date": "2026-09-08 05:49:06",
+    "public": true,
+    "schema_version": 1
+}

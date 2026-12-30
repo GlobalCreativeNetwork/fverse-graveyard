@@ -1,0 +1,9 @@
+{
+    "kind": "daily_digest",
+    "period": "2026-09",
+    "record_count": 150,
+    "bytes": 2113,
+    "sha256": "2b6cdb97d78d4e554d6bd213d11ac68a3a09e3ced43622c8ef9627f8b40ed795",
+    "schema_version": 1,
+    "public": true
+}

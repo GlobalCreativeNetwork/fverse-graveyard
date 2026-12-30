@@ -1,0 +1,8 @@
+{
+    "kind": "orphaned_settlements",
+    "period": "2026-12-30",
+    "record_count": 247,
+    "bytes": 6023,
+    "sha256": "71649b6f6bfefc2882e092504e1c4fdf3585307fd9ddedef79a53ff6ef7c658a",
+    "note": "Archive-only snapshot of settlements standing on the 927 released dead-avatar sectors. Not removed from live DB."
+}

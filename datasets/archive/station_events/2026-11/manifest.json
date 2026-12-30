@@ -1,0 +1,13 @@
+{
+    "kind": "station_events",
+    "period": "2026-11",
+    "record_count": 11142,
+    "bytes": 118833,
+    "sha256": "431d81455d861a47ac9617d6d5bc78c67cb229f4597b295037d8a6bd417f5807",
+    "min_id": 5549,
+    "max_id": 16690,
+    "min_date": "2026-11-01 00:04:17",
+    "max_date": "2026-11-30 23:55:21",
+    "public": true,
+    "schema_version": 1
+}

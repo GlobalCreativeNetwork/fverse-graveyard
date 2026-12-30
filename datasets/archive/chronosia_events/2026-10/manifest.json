@@ -1,0 +1,13 @@
+{
+    "kind": "chronosia_events",
+    "period": "2026-10",
+    "record_count": 24700,
+    "bytes": 201133,
+    "sha256": "d79a0ea0113f39e4c5b60409c614849f18489e97c66c78009f77e752f93bfa51",
+    "min_id": 115534,
+    "max_id": 140233,
+    "min_date": "2026-10-01 00:00:32",
+    "max_date": "2026-10-31 23:50:20",
+    "public": true,
+    "schema_version": 1
+}

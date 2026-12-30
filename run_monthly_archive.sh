@@ -21,7 +21,7 @@ done
 log() { printf '[%s] %s\n' "$(date '+%Y-%m-%d %H:%M:%S %Z')" "$*"; }
 
 WHO=$(ssh -o BatchMode=yes vimexx 'whoami')
-[ "$WHO" = "fverseun" ] || { echo "ABORT: ssh vimexx is '$WHO', expected fverseun" >&2; exit 1; }
+[ "$WHO" = "fverseun" ] || { echo "ABORT: ssh fverseun is '$WHO', expected fverseun" >&2; exit 1; }
 
 cd "$REPO_DIR"
 git fetch -q origin
@@ -33,7 +33,7 @@ trap 'rm -rf "$WORK"; ssh -o BatchMode=yes vimexx "rm -rf ~/$REMOTE_TMP" >/dev/n
 
 log "1/4 export (read-only) from fverseun"
 ssh -o BatchMode=yes vimexx "rm -rf ~/$REMOTE_TMP && mkdir -p ~/$REMOTE_TMP/out && chmod 700 ~/$REMOTE_TMP"
-scp -q "$SCRIPTS/export_readonly.php" "vimexx:$REMOTE_TMP/export_readonly.php"
+scp -q "$SCRIPTS/export_readonly.php" "fverseun:$REMOTE_TMP/export_readonly.php"
 ssh -o BatchMode=yes vimexx "php ~/$REMOTE_TMP/export_readonly.php /home/fverseun/$REMOTE_TMP/out"
 ssh -o BatchMode=yes vimexx "cd ~/$REMOTE_TMP/out && tar cf - ." | tar xf - -C "$WORK"
 
@@ -70,7 +70,7 @@ fi
 if [ "$PRUNE" = 1 ]; then
   log "4/4 prune live graveyard to 500 (after verified push)"
   BK="mw_backups_offweb/graveyard-monthly-$(date '+%Y%m%d-%H%M%S')"
-  scp -q "$SCRIPTS/prune_graveyard.php" "vimexx:$REMOTE_TMP/prune_graveyard.php"
+  scp -q "$SCRIPTS/prune_graveyard.php" "fverseun:$REMOTE_TMP/prune_graveyard.php"
   ssh -o BatchMode=yes vimexx "php ~/$REMOTE_TMP/prune_graveyard.php"          # dry run report
   ssh -o BatchMode=yes vimexx "mkdir -p ~/$BK && php -r '
     require \"/home/fverseun/domains/fverseunleashed.com/includes/db.php\";

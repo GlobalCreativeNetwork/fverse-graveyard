@@ -1,0 +1,13 @@
+{
+    "kind": "agent_actions",
+    "period": "2026-05",
+    "record_count": 51812,
+    "bytes": 413375,
+    "sha256": "4427c309ccd1f574be2d45ff5c26be577ff985fca2d45774a250ca1078d4ab5f",
+    "min_id": 478139,
+    "max_id": 815359,
+    "min_date": "2026-05-01 00:00:24",
+    "max_date": "2026-05-31 23:59:07",
+    "public": true,
+    "schema_version": 1
+}
