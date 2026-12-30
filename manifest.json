@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-30T22:39:55+01:00",
+  "generated_at": "2026-12-30T22:57:20+01:00",
   "repository": "https://github.com/GlobalCreativeNetwork/fverse-graveyard",
   "license": "CC0-1.0",
-  "file_count": 72,
-  "total_bytes": 122448223,
+  "file_count": 94,
+  "total_bytes": 122641534,
   "files": [
     {
       "path": "datasets/archive/agent_actions/2026-02/agent_actions_2026-02.jsonl.gz",
@@ -154,6 +154,138 @@
       "rows": 6442,
       "bytes": 57050,
       "sha256": "1e5923436cbfd04039688a4275690a78b22297c349847503ac919c515af814fe"
+    },
+    {
+      "path": "datasets/archive/dead_clan_members/20261230215334_5c4d/dead_clan_members_20261230215334_5c4d.csv.gz",
+      "rows": 500,
+      "bytes": 9417,
+      "sha256": "c73a89fb7a9ac1d0783b037d5841e8802c5c7b460d34fd09bc522e410d3c860e"
+    },
+    {
+      "path": "datasets/archive/dead_clan_members/20261230215334_5c4d/dead_clan_members_20261230215334_5c4d.jsonl.gz",
+      "rows": 500,
+      "bytes": 9949,
+      "sha256": "de7f47dae25b8c450c32672ccf9998286cebf2d839234e67b238078fab009778"
+    },
+    {
+      "path": "datasets/archive/dead_clan_members/20261230215334_6d1a/dead_clan_members_20261230215334_6d1a.csv.gz",
+      "rows": 500,
+      "bytes": 9333,
+      "sha256": "022965aab7a7018e916728f68346fa56226ff626c443c2f4dc7fc77fb0738dc9"
+    },
+    {
+      "path": "datasets/archive/dead_clan_members/20261230215334_6d1a/dead_clan_members_20261230215334_6d1a.jsonl.gz",
+      "rows": 500,
+      "bytes": 9867,
+      "sha256": "02b011ce4a41a0f0a65b7a1d0f21365a4544c5d58d7b959afd4484b6055b3ab7"
+    },
+    {
+      "path": "datasets/archive/dead_clan_members/20261230215334_c4d5/dead_clan_members_20261230215334_c4d5.csv.gz",
+      "rows": 500,
+      "bytes": 9142,
+      "sha256": "91e6389307e26a22dfaa9fc1d9d01d7cb5be2e34815425fd0c74672fe5428738"
+    },
+    {
+      "path": "datasets/archive/dead_clan_members/20261230215334_c4d5/dead_clan_members_20261230215334_c4d5.jsonl.gz",
+      "rows": 500,
+      "bytes": 9669,
+      "sha256": "36bce7ee1d17ab7afdb2949b7978274c4b3e154d509734fed244d7c19b27c235"
+    },
+    {
+      "path": "datasets/archive/dead_clan_members/20261230215334_e1ab/dead_clan_members_20261230215334_e1ab.csv.gz",
+      "rows": 500,
+      "bytes": 7856,
+      "sha256": "dd8de2f0dcbc6af46a911a6d4549d7c0627e6dc55df17f16df0dc78ceef2a4c9"
+    },
+    {
+      "path": "datasets/archive/dead_clan_members/20261230215334_e1ab/dead_clan_members_20261230215334_e1ab.jsonl.gz",
+      "rows": 500,
+      "bytes": 8234,
+      "sha256": "8ac15d9e37685070eb8aa2de5e8c0be9c3e5b292c6035fe940ddd9aaf8327767"
+    },
+    {
+      "path": "datasets/archive/dead_clan_members/20261230215334_fbb5/dead_clan_members_20261230215334_fbb5.csv.gz",
+      "rows": 500,
+      "bytes": 8438,
+      "sha256": "ba38b01148fd411260dd2fcb3405899017030ebe47b216c7a9d7993ef37a1071"
+    },
+    {
+      "path": "datasets/archive/dead_clan_members/20261230215334_fbb5/dead_clan_members_20261230215334_fbb5.jsonl.gz",
+      "rows": 500,
+      "bytes": 8981,
+      "sha256": "e24555f65abc178854b1cce637da990bc33aa475500f14303f34b2778d029f40"
+    },
+    {
+      "path": "datasets/archive/dead_clan_members/20261230215335_2a8e/dead_clan_members_20261230215335_2a8e.csv.gz",
+      "rows": 464,
+      "bytes": 8515,
+      "sha256": "3a3217244d56b35bdb3d2d5113cad5f3765b4a64377e177f7f9d23b30276525f"
+    },
+    {
+      "path": "datasets/archive/dead_clan_members/20261230215335_2a8e/dead_clan_members_20261230215335_2a8e.jsonl.gz",
+      "rows": 464,
+      "bytes": 8950,
+      "sha256": "ca381539447b6a0d0e38d2695ba607d6022a5c0491a43f8fc43f9fbaa35c018a"
+    },
+    {
+      "path": "datasets/archive/dead_clan_members/20261230215335_4f61/dead_clan_members_20261230215335_4f61.csv.gz",
+      "rows": 500,
+      "bytes": 8987,
+      "sha256": "d6fa80625b15743fbcdb08df5f07fc4c658cfece967d32b3b6390f3f6a31afda"
+    },
+    {
+      "path": "datasets/archive/dead_clan_members/20261230215335_4f61/dead_clan_members_20261230215335_4f61.jsonl.gz",
+      "rows": 500,
+      "bytes": 9486,
+      "sha256": "aaaeac23f63480b46416a4cbe19d4f19dd2af8d7ebf341306aaccc2e89e3af40"
+    },
+    {
+      "path": "datasets/archive/dead_clan_members/20261230215335_7680/dead_clan_members_20261230215335_7680.csv.gz",
+      "rows": 500,
+      "bytes": 9056,
+      "sha256": "5ea6f02609b033b9d94e99d07d2edd4d552305fc3c9e11966af63e83fff089a2"
+    },
+    {
+      "path": "datasets/archive/dead_clan_members/20261230215335_7680/dead_clan_members_20261230215335_7680.jsonl.gz",
+      "rows": 500,
+      "bytes": 9575,
+      "sha256": "eb794ea7bfb0d725c84e06840b1c5cf45cfa99dd51a5257316338688a185f6ad"
+    },
+    {
+      "path": "datasets/archive/dead_clan_members/20261230215335_8a88/dead_clan_members_20261230215335_8a88.csv.gz",
+      "rows": 500,
+      "bytes": 9138,
+      "sha256": "361f88789ae07074b22c2eeb133db34674a00e8397086230a5d9294ce68b872a"
+    },
+    {
+      "path": "datasets/archive/dead_clan_members/20261230215335_8a88/dead_clan_members_20261230215335_8a88.jsonl.gz",
+      "rows": 500,
+      "bytes": 9678,
+      "sha256": "f032c1720f7f3d15a1bde46ff48f3e3dbf3e338466df47c5407cf0f9342d64d7"
+    },
+    {
+      "path": "datasets/archive/dead_clan_members/20261230215335_dc14/dead_clan_members_20261230215335_dc14.csv.gz",
+      "rows": 500,
+      "bytes": 8894,
+      "sha256": "1a7eca9220af30b4283589918fcbf2b013c5c37b435d1a52460f5d1b03f82327"
+    },
+    {
+      "path": "datasets/archive/dead_clan_members/20261230215335_dc14/dead_clan_members_20261230215335_dc14.jsonl.gz",
+      "rows": 500,
+      "bytes": 9408,
+      "sha256": "ebc907e252e6d661ee5c390348f55f04afeaf0a4af0c460cac7aa84d12a1b8d9"
+    },
+    {
+      "path": "datasets/archive/dead_settlements/20261230215334_c727/dead_settlements_20261230215334_c727.csv.gz",
+      "rows": 239,
+      "bytes": 5015,
+      "sha256": "a143c25f1ded00dd0faee6725529669e534d612060e24a8fb34aba3cacd1fad5"
+    },
+    {
+      "path": "datasets/archive/dead_settlements/20261230215334_c727/dead_settlements_20261230215334_c727.jsonl.gz",
+      "rows": 239,
+      "bytes": 5723,
+      "sha256": "ed9bff9c3e933b93220bb08daf8ffe30b590e249e32d0b3ee7b0fe630c727ba0"
     },
     {
       "path": "datasets/archive/digests/2026-02/daily_digest_2026-02.jsonl.gz",
