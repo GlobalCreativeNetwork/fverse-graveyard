@@ -1,13 +1,13 @@
 {
     "kind": "agent_actions",
     "period": "2026-12",
-    "record_count": 125639,
-    "bytes": 3063354,
-    "sha256": "8f59ded3e2db116601552914eea10c0199c7935826183d23adb9cb1333fef923",
-    "min_id": 2773296,
-    "max_id": 2943242,
-    "min_date": "2026-12-01 00:00:48",
-    "max_date": "2026-12-16 21:27:00",
+    "record_count": 1725,
+    "bytes": 43094,
+    "sha256": "49f107ce11620cc142e064411a037af81b2156fb4f1286a506c443c6abc20c8c",
+    "min_id": 2943243,
+    "max_id": 2945603,
+    "min_date": "2026-12-16 21:28:00",
+    "max_date": "2026-12-17 02:48:12",
     "public": true,
     "schema_version": 1
 }

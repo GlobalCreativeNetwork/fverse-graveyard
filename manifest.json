@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-30T22:57:20+01:00",
+  "generated_at": "2026-12-31T03:50:21+01:00",
   "repository": "https://github.com/GlobalCreativeNetwork/fverse-graveyard",
   "license": "CC0-1.0",
-  "file_count": 94,
-  "total_bytes": 122641534,
+  "file_count": 101,
+  "total_bytes": 122750439,
   "files": [
     {
       "path": "datasets/archive/agent_actions/2026-02/agent_actions_2026-02.jsonl.gz",
@@ -72,6 +72,12 @@
       "sha256": "8f59ded3e2db116601552914eea10c0199c7935826183d23adb9cb1333fef923"
     },
     {
+      "path": "datasets/archive/agent_actions/2026-12/agent_actions_2026-12_20261231024849.jsonl.gz",
+      "rows": 1725,
+      "bytes": 43094,
+      "sha256": "49f107ce11620cc142e064411a037af81b2156fb4f1286a506c443c6abc20c8c"
+    },
+    {
       "path": "datasets/archive/bulletin/2026-10/bulletin_2026-10.jsonl.gz",
       "rows": 58904,
       "bytes": 1143489,
@@ -84,10 +90,22 @@
       "sha256": "b8be01ee4e01d481cc968fe818bcc9bedae6813414930344d25fb5a363adf175"
     },
     {
+      "path": "datasets/archive/bulletin/2026-11/bulletin_2026-11_20261231024850.jsonl.gz",
+      "rows": 83,
+      "bytes": 3545,
+      "sha256": "b495a550399842461533445671cf4ced9e5ca5ec7f7393c24cc163cab6914e22"
+    },
+    {
       "path": "datasets/archive/bulletin/2026-12/bulletin_2026-12.jsonl.gz",
       "rows": 219402,
       "bytes": 3909413,
       "sha256": "f90a3b8d358a2d012631f8e632050cb57d160c777aed97bd637c072235906c12"
+    },
+    {
+      "path": "datasets/archive/bulletin/2026-12/bulletin_2026-12_20261231024850.jsonl.gz",
+      "rows": 3204,
+      "bytes": 60395,
+      "sha256": "70796132aecafb02a4c1aec2d09b27e163cd290cf188ad95da40965bd941503f"
     },
     {
       "path": "datasets/archive/chronosia_events/2026-05/chronosia_events_2026-05.jsonl.gz",
@@ -138,6 +156,12 @@
       "sha256": "1b976fb77b52231dc1430d9c88335b29a0fb79843113af827c95f7bdffec3269"
     },
     {
+      "path": "datasets/archive/chronosia_events/2026-12/chronosia_events_2026-12_20261231024851.jsonl.gz",
+      "rows": 171,
+      "bytes": 1766,
+      "sha256": "981b24133d43553a9926168bbfa0d463804328c2d64fa934c941e64058457a3e"
+    },
+    {
       "path": "datasets/archive/clan_activity/2026-10/clan_activity_2026-10.jsonl.gz",
       "rows": 945,
       "bytes": 8278,
@@ -154,6 +178,12 @@
       "rows": 6442,
       "bytes": 57050,
       "sha256": "1e5923436cbfd04039688a4275690a78b22297c349847503ac919c515af814fe"
+    },
+    {
+      "path": "datasets/archive/clan_activity/2026-12/clan_activity_2026-12_20261231024851.jsonl.gz",
+      "rows": 66,
+      "bytes": 790,
+      "sha256": "812f7197d197ae6dd7ed111959a3646ad0f5c1458202449a864b787b0dd49671"
     },
     {
       "path": "datasets/archive/dead_clan_members/20261230215334_5c4d/dead_clan_members_20261230215334_5c4d.csv.gz",
@@ -349,9 +379,9 @@
     },
     {
       "path": "datasets/archive/digests/2026-12/daily_digest_2026-12.jsonl.gz",
-      "rows": 270,
-      "bytes": 6178,
-      "sha256": "aa3656e4768a5b41c1dc4132db6cc87ce2896eb8fad0992a2cdc9c302016d030"
+      "rows": 144,
+      "bytes": 3509,
+      "sha256": "2548b6f441ccfe77046d43a80610105c25d9c197bb84cba03c46a1a6b7d4e19a"
     },
     {
       "path": "datasets/archive/orphaned_avatars/2026-12-30/orphaned_avatars_2026-12-30.csv.gz",
@@ -382,6 +412,12 @@
       "rows": 5978,
       "bytes": 63802,
       "sha256": "0d69fbb0f06660e9cead78a8ae1d8492441136627ce53f8c4ffd90ed6df34fee"
+    },
+    {
+      "path": "datasets/archive/station_events/2026-12/station_events_2026-12_20261231024851.jsonl.gz",
+      "rows": 72,
+      "bytes": 1142,
+      "sha256": "f539b9040c6b48711acad30288f41e6271c605eb89b084d51dcd5c7753cf3e58"
     },
     {
       "path": "datasets/archive/technora_events/2026-04/technora_events_2026-04.jsonl.gz",
@@ -430,6 +466,12 @@
       "rows": 8692,
       "bytes": 50465,
       "sha256": "e5427a368ac17ed8e8f604f5086f2618bc4fd79e3d5f9061469f4932bcbf70a2"
+    },
+    {
+      "path": "datasets/archive/technora_events/2026-12/technora_events_2026-12_20261231024851.jsonl.gz",
+      "rows": 123,
+      "bytes": 842,
+      "sha256": "09e697b14aff40a8c97767fa139c720a896c62888baf083f63dae9c26a548009"
     },
     {
       "path": "datasets/graveyard/graveyard_ai.csv",

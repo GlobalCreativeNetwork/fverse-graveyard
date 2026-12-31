@@ -1,13 +1,13 @@
 {
     "kind": "chronosia_events",
     "period": "2026-12",
-    "record_count": 12544,
-    "bytes": 102467,
-    "sha256": "1b976fb77b52231dc1430d9c88335b29a0fb79843113af827c95f7bdffec3269",
-    "min_id": 163658,
-    "max_id": 176201,
-    "min_date": "2026-12-01 00:00:43",
-    "max_date": "2026-12-16 21:30:22",
+    "record_count": 171,
+    "bytes": 1766,
+    "sha256": "981b24133d43553a9926168bbfa0d463804328c2d64fa934c941e64058457a3e",
+    "min_id": 176202,
+    "max_id": 176372,
+    "min_date": "2026-12-16 21:40:12",
+    "max_date": "2026-12-17 02:40:14",
     "public": true,
     "schema_version": 1
 }
