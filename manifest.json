@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-31T03:50:21+01:00",
+  "generated_at": "2027-01-01T03:48:37+01:00",
   "repository": "https://github.com/GlobalCreativeNetwork/fverse-graveyard",
   "license": "CC0-1.0",
-  "file_count": 101,
-  "total_bytes": 122750439,
+  "file_count": 108,
+  "total_bytes": 123234279,
   "files": [
     {
       "path": "datasets/archive/agent_actions/2026-02/agent_actions_2026-02.jsonl.gz",
@@ -78,6 +78,12 @@
       "sha256": "49f107ce11620cc142e064411a037af81b2156fb4f1286a506c443c6abc20c8c"
     },
     {
+      "path": "datasets/archive/agent_actions/2026-12/agent_actions_2026-12_20270101024718.jsonl.gz",
+      "rows": 7975,
+      "bytes": 195099,
+      "sha256": "95b66c3bfefbcf70d583093ff275197856bd54d0da36fbdb3462d677e6364ffd"
+    },
+    {
       "path": "datasets/archive/bulletin/2026-10/bulletin_2026-10.jsonl.gz",
       "rows": 58904,
       "bytes": 1143489,
@@ -106,6 +112,12 @@
       "rows": 3204,
       "bytes": 60395,
       "sha256": "70796132aecafb02a4c1aec2d09b27e163cd290cf188ad95da40965bd941503f"
+    },
+    {
+      "path": "datasets/archive/bulletin/2026-12/bulletin_2026-12_20270101024720.jsonl.gz",
+      "rows": 14644,
+      "bytes": 269691,
+      "sha256": "af471d186a3b791ce17dbc5c535bce5a6e21eed61aa6fe798ac44be031da6863"
     },
     {
       "path": "datasets/archive/chronosia_events/2026-05/chronosia_events_2026-05.jsonl.gz",
@@ -162,6 +174,12 @@
       "sha256": "981b24133d43553a9926168bbfa0d463804328c2d64fa934c941e64058457a3e"
     },
     {
+      "path": "datasets/archive/chronosia_events/2026-12/chronosia_events_2026-12_20270101024722.jsonl.gz",
+      "rows": 807,
+      "bytes": 7009,
+      "sha256": "807c5837b6cbc6925fbf067624c997319b9abe6579fa20a0bc62a8b3571c3df6"
+    },
+    {
       "path": "datasets/archive/clan_activity/2026-10/clan_activity_2026-10.jsonl.gz",
       "rows": 945,
       "bytes": 8278,
@@ -184,6 +202,12 @@
       "rows": 66,
       "bytes": 790,
       "sha256": "812f7197d197ae6dd7ed111959a3646ad0f5c1458202449a864b787b0dd49671"
+    },
+    {
+      "path": "datasets/archive/clan_activity/2026-12/clan_activity_2026-12_20270101024722.jsonl.gz",
+      "rows": 405,
+      "bytes": 3810,
+      "sha256": "c9179bcf5601f4ab449c4fa706ab13f867e771a2ddfcd93c0b695a8ed43c319f"
     },
     {
       "path": "datasets/archive/dead_clan_members/20261230215334_5c4d/dead_clan_members_20261230215334_5c4d.csv.gz",
@@ -379,9 +403,15 @@
     },
     {
       "path": "datasets/archive/digests/2026-12/daily_digest_2026-12.jsonl.gz",
-      "rows": 144,
-      "bytes": 3509,
-      "sha256": "2548b6f441ccfe77046d43a80610105c25d9c197bb84cba03c46a1a6b7d4e19a"
+      "rows": 135,
+      "bytes": 3364,
+      "sha256": "ccd5c3def9eba929cdc89c5e1693534f2247bed7f0cbac27680cf85cc4efb2ae"
+    },
+    {
+      "path": "datasets/archive/digests/2027-01/daily_digest_2027-01.jsonl.gz",
+      "rows": 9,
+      "bytes": 423,
+      "sha256": "87c4b512975349df95fa903838ef06e7252ebdcab73513abc62077347e62d92d"
     },
     {
       "path": "datasets/archive/orphaned_avatars/2026-12-30/orphaned_avatars_2026-12-30.csv.gz",
@@ -418,6 +448,12 @@
       "rows": 72,
       "bytes": 1142,
       "sha256": "f539b9040c6b48711acad30288f41e6271c605eb89b084d51dcd5c7753cf3e58"
+    },
+    {
+      "path": "datasets/archive/station_events/2026-12/station_events_2026-12_20270101024722.jsonl.gz",
+      "rows": 392,
+      "bytes": 4571,
+      "sha256": "ffcc2f6b7599a4752665dc446bd20f484a750fed7ab2a037b567bb3ef9c3e980"
     },
     {
       "path": "datasets/archive/technora_events/2026-04/technora_events_2026-04.jsonl.gz",
@@ -472,6 +508,12 @@
       "rows": 123,
       "bytes": 842,
       "sha256": "09e697b14aff40a8c97767fa139c720a896c62888baf083f63dae9c26a548009"
+    },
+    {
+      "path": "datasets/archive/technora_events/2026-12/technora_events_2026-12_20270101024722.jsonl.gz",
+      "rows": 535,
+      "bytes": 3382,
+      "sha256": "07ea11e6cbdafea46a3bb24a3db3ace7187f98ac747d0840a25ac0ae5bb16359"
     },
     {
       "path": "datasets/graveyard/graveyard_ai.csv",

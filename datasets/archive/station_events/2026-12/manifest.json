@@ -1,13 +1,13 @@
 {
     "kind": "station_events",
     "period": "2026-12",
-    "record_count": 72,
-    "bytes": 1142,
-    "sha256": "f539b9040c6b48711acad30288f41e6271c605eb89b084d51dcd5c7753cf3e58",
-    "min_id": 22669,
-    "max_id": 22740,
-    "min_date": "2026-12-16 21:38:00",
-    "max_date": "2026-12-17 02:40:15",
+    "record_count": 392,
+    "bytes": 4571,
+    "sha256": "ffcc2f6b7599a4752665dc446bd20f484a750fed7ab2a037b567bb3ef9c3e980",
+    "min_id": 22741,
+    "max_id": 23132,
+    "min_date": "2026-12-17 02:55:16",
+    "max_date": "2026-12-18 02:43:56",
     "public": true,
     "schema_version": 1
 }

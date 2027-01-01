@@ -1,13 +1,13 @@
 {
     "kind": "technora_events",
     "period": "2026-12",
-    "record_count": 123,
-    "bytes": 842,
-    "sha256": "09e697b14aff40a8c97767fa139c720a896c62888baf083f63dae9c26a548009",
-    "min_id": 51089,
-    "max_id": 51211,
-    "min_date": "2026-12-16 21:31:56",
-    "max_date": "2026-12-17 02:48:07",
+    "record_count": 535,
+    "bytes": 3382,
+    "sha256": "07ea11e6cbdafea46a3bb24a3db3ace7187f98ac747d0840a25ac0ae5bb16359",
+    "min_id": 51212,
+    "max_id": 51746,
+    "min_date": "2026-12-17 02:57:55",
+    "max_date": "2026-12-18 02:45:53",
     "public": true,
     "schema_version": 1
 }

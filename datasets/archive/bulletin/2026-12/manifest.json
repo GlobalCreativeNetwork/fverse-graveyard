@@ -1,13 +1,13 @@
 {
     "kind": "bulletin",
     "period": "2026-12",
-    "record_count": 3204,
-    "bytes": 60395,
-    "sha256": "70796132aecafb02a4c1aec2d09b27e163cd290cf188ad95da40965bd941503f",
-    "min_id": 3961023,
-    "max_id": 4232283,
-    "min_date": "2026-12-01 00:01:13",
-    "max_date": "2026-12-17 02:48:12",
+    "record_count": 14644,
+    "bytes": 269691,
+    "sha256": "af471d186a3b791ce17dbc5c535bce5a6e21eed61aa6fe798ac44be031da6863",
+    "min_id": 3962994,
+    "max_id": 4249055,
+    "min_date": "2026-12-01 02:49:11",
+    "max_date": "2026-12-18 02:47:02",
     "public": true,
     "schema_version": 1
 }
