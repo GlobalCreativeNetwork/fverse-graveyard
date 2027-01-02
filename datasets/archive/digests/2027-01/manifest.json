@@ -1,9 +1,9 @@
 {
     "kind": "daily_digest",
     "period": "2027-01",
-    "record_count": 9,
-    "bytes": 423,
-    "sha256": "87c4b512975349df95fa903838ef06e7252ebdcab73513abc62077347e62d92d",
+    "record_count": 18,
+    "bytes": 656,
+    "sha256": "e4454d366711807a76651e793892c46cf6e4ff4850359fd1783c40adde57044e",
     "schema_version": 1,
     "public": true
 }

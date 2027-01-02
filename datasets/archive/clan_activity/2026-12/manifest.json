@@ -1,13 +1,13 @@
 {
     "kind": "clan_activity",
     "period": "2026-12",
-    "record_count": 405,
-    "bytes": 3810,
-    "sha256": "c9179bcf5601f4ab449c4fa706ab13f867e771a2ddfcd93c0b695a8ed43c319f",
-    "min_id": 20114,
-    "max_id": 20518,
-    "min_date": "2026-12-17 02:50:16",
-    "max_date": "2026-12-18 02:42:09",
+    "record_count": 410,
+    "bytes": 3814,
+    "sha256": "f5c5828bd906b55e805ff7d9af6b5f0575139bb88fe77a73a7cd9bae708912a3",
+    "min_id": 20519,
+    "max_id": 20928,
+    "min_date": "2026-12-18 02:50:19",
+    "max_date": "2026-12-19 02:40:57",
     "public": true,
     "schema_version": 1
 }
